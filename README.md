@@ -2,7 +2,7 @@
 
 #DokManager — Personal Finance & Expense Tracker
 
-**[App Name]** is a desktop application designed for individuals who want to take full control of their personal finances. Built to simplify and automate tracking both income and expenses, it helps you manage your budget faster, smarter, and without unnecessary clutter.
+**DokManager** is a desktop application designed for individuals who want to take full control of their personal finances. Built to simplify and automate tracking both income and expenses, it helps you manage your budget faster, smarter, and without unnecessary clutter.
 
 ---
 
